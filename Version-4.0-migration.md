@@ -1,6 +1,6 @@
 Migration process for supporting PyOpenGL v4.0:
 
-1. Upgrade Python to 3.9 or later.
+1. Upgrade Python to 3.9 or later. If using NumPy, upgrade to NumPy 2.0 or later.
 
 2. On Windows, if using GLUT/GLE (ie calling `glutInit()`), `glut` packaging extra must specified in the dependency requirement:
 
@@ -8,7 +8,7 @@ Migration process for supporting PyOpenGL v4.0:
    pip install PyOpenGL[glut]
    ```
 
-3. Ensure the installed `PyOpenGL_accelerate` has the same version as PyOpenGL
+3. Ensure the installed `PyOpenGL_accelerate` has the same version as PyOpenGL.
 
 ### Other breaking changes
 
